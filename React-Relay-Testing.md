@@ -7,3 +7,7 @@ https://egghead.io/lessons/react-testing-running-tests
 ### Jest
 
 ### Karma
+
+
+## Relay
+- https://medium.com/entria/relay-integration-test-with-jest-71236fb36d44
